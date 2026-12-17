@@ -1,0 +1,52 @@
+@font-face {
+  font-family: "Source Sans 3";
+  src: url(../fonts/SourceSans3-Regular.ttf);
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url(../fonts/Fraunces-Regular.ttf);
+}
+
+:root {
+  --color-primary: #2b2a4c;
+  --color-action: #9a4e35;
+  --color-decoration: #b5654a;
+  --color-background: #f7f3ec;
+  --color-tarjet: #fff;
+  --color-main-text: #1f1e2e;
+  --color-secindary-text: #6b6878;
+  --color-success: #3f6e4d;
+  --color-error: #b03a2e;
+
+  --font-title: "Fraunces";
+  --font-body: "Source Sans 3";
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-title);
+}
+
+p,
+a,
+span,
+button,
+input,
+label,
+button {
+  font-family: var(--font-body);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+li {
+  list-style: none;
+}
