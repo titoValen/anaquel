@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('payments', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('order_id');
+            $table->foreignId('order_id')->constrained('orders');
             $table->string('mp_preference_id')->nullable();
             $table->string('mp_payment_id')->nullable()->unique();
             $table->string('status');
