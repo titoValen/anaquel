@@ -31,6 +31,6 @@ class Order extends Model
 
     public function payments(): HasMany
     {
-        return $this->hasMany(Payments::class);
+        return $this->hasMany(Payment::class);
     }
 }
