@@ -13,16 +13,22 @@ class UserSeeder extends Seeder
      */
     public function run(): void
     {
-        User::create([
-            'name' => 'admin',
-            'email' => 'admin@anaquel.test',
-            'password' => Hash::make('password'),
-        ])->forceFill(['is_admin' => true])->save();
+        User::updateOrCreate(
+            ['email' => 'admin@anaquel.test'],
+            [
+                'name' => 'admin',
+                'password' => Hash::make('password'),
+                'is_admin' => true,
+            ],
+        );
 
-        User::create([
-            'name' => 'cliente',
-            'email' => 'cliente@anaquel.test',
-            'password' => Hash::make('password'),
-        ]);
+        User::updateOrCreate(
+            ['email' => 'cliente@anaquel.test'],
+            [
+                'name' => 'cliente',
+                'password' => Hash::make('password'),
+                'is_admin' => false,
+            ],
+        );
     }
 }
